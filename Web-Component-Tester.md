@@ -28,3 +28,7 @@
     * WCT provides local copy of browser.js if it finds reference to `web-component-tester/browser.js`
 
 * [Run Tests](https://github.com/Polymer/web-component-tester#running-your-tests)
+
+### Notes
+* WCT defers tests till `WebComponentsReady` is fired
+* [Grunt config](https://github.com/Polymer/web-component-tester#grunt)
