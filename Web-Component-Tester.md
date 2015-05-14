@@ -10,8 +10,8 @@
 
 ### Chai : Assertion library
 * should
-* expect
-* assert
+* expect (exposed via wct)
+* assert (exposed via wct)
 
 ### Running wct tests
 * Web server
