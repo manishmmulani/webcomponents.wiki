@@ -1,5 +1,3 @@
-Web-component-tester
-
 Documentation : [WCT](https://github.com/Polymer/web-component-tester)
 
 Mocha :  
@@ -9,3 +7,7 @@ Mocha :
 * Mocha tries to find test files under 'test' directory. However, various other options are available.
 [Test Options](http://stackoverflow.com/questions/10753288/how-to-specify-test-directory-for-mocha)
 
+Chai : Assertion library
+* should
+* expect
+* assert
