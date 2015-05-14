@@ -14,13 +14,15 @@
 * assert
 
 ### Running wct tests
-1. HTML Suites
-** 
+1. HTML Suites  
+*
+
 2. WCT command line tool  
-** Install through NPM
-** Java dependency. $PATH
-** will run tests under 'test' directory by default.
-** wct.conf.js at the root of your project.
+* Install through NPM  
+* Java dependency. $PATH  
+* will run tests under 'test' directory by default.  
+* wct.conf.js at the root of your project.  
+
 [Run Tests](https://github.com/Polymer/web-component-tester#running-your-tests)
 
 ### browser.js
