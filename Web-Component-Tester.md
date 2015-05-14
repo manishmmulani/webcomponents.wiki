@@ -18,8 +18,8 @@
   
 * WCT command line tool  
     * Install through NPM  
-    * Java dependency. $PATH  
-    * will run tests under 'test' directory by default.  
+    * Java dependency. `$PATH`  
+    * will run tests under `/test` directory by default. Override this by `wct /path/to/test`  
     * wct.conf.js at the root of your project.  
 
 [Run Tests](https://github.com/Polymer/web-component-tester#running-your-tests)
