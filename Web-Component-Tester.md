@@ -14,17 +14,17 @@
 * assert
 
 ### Running wct tests
-* HTML Suites  
+* Web server
+    * HTML Suites.
+    * Include browser.js
+        * Contains all of WCT's client-side logic
+        * Loads bundled libraries like Mocha & Chai
   
 * WCT command line tool  
     * Install through NPM  
     * Java dependency. `$PATH`  
     * will run tests under `/test` directory by default. Override this by `wct /path/to/test`  
     * wct.conf.js at the root of your project.  
+    * WCT provides local copy of browser.js if it finds reference to `web-component-tester/browser.js`
 
-[Run Tests](https://github.com/Polymer/web-component-tester#running-your-tests)
-
-### browser.js
-* Contains all of WCT's client-side logic
-* Loads bundled libraries like Mocha & Chai
-* 
+* [Run Tests](https://github.com/Polymer/web-component-tester#running-your-tests)
