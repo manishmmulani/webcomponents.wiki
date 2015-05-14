@@ -1,5 +1,6 @@
-### Official documentation :  
-[WCT](https://github.com/Polymer/web-component-tester)
+### Documentation :  
+* [WCT](https://github.com/Polymer/web-component-tester)
+* [Motivation for web-component-tester tool](https://www.polymer-project.org/0.5/articles/unit-testing-elements.html)
 
 ### Mocha :  
 * Test framework with support for TDD (suite, test) & BDD (describe, it)  
